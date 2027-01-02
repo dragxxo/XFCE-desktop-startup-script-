@@ -191,7 +191,7 @@ Use only flags listed by `display --help` for the version you selected.
 .
 ├── install.sh
 └── versions/
-    └── advanced-display-v5.5.4.sh
+    └── advanced-display-v5.5.5.sh
 ```
 
 Keep the launcher filename in `versions/` consistent with the default
