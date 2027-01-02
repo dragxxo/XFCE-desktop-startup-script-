@@ -258,6 +258,7 @@ if [[ $START == "true" ]] ; then
 		rm -f "$HOME/XFCE.log"
 	fi
 	echo -e "${GREEN}XFCE SESSION EXITED WITH CODE 0${RESET}"
+	exit 0
 fi
 show_help
 
